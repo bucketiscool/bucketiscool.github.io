@@ -82,6 +82,10 @@
     "subject": "Algebra",
     "notes": [
       {
+        "title": "Week 12",
+        "path": "assets/Algebra/Week 12.pdf"
+      },
+      {
         "title": "Week 11",
         "path": "assets/Algebra/Week 11.pdf"
       },
@@ -232,6 +236,10 @@
   {
     "subject": "Physics",
     "notes": [
+      {
+        "title": "Week 12",
+        "path": "assets/Physics/Week 12.pdf"
+      },
       {
         "title": "Week 11",
         "path": "assets/Physics/Week 11.pdf"
