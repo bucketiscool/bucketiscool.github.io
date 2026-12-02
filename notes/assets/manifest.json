@@ -3,6 +3,10 @@
     "subject": "Stats",
     "notes": [
       {
+        "title": "Week 12",
+        "path": "assets/Stats/Week 12.pdf"
+      },
+      {
         "title": "Week 11",
         "path": "assets/Stats/Week 11.pdf"
       },
@@ -150,6 +154,10 @@
   {
     "subject": "Calculus",
     "notes": [
+      {
+        "title": "Missed Lectures",
+        "path": "assets/Calculus/Missed Lectures.pdf"
+      },
       {
         "title": "Week 12",
         "path": "assets/Calculus/Week 12.pdf"
